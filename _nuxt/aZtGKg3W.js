@@ -1,0 +1,1 @@
+import{_ as a,a as c,b as s}from"./BPF9cZ0U.js";import{_ as r,o as p,c as m,b as o,R as d}from"./DresPjGO.js";import"./Ck_mFPT_.js";const u={},l={class:"layout-home"};function f(e,i){const t=a,n=c,_=s;return p(),m("div",l,[o(t,{overlay:!0}),o(n),d(e.$slots,"default",{},void 0),o(_)])}const b=r(u,[["render",f],["__scopeId","data-v-51ed87ca"]]);export{b as default};
